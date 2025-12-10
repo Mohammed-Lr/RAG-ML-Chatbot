@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 # Configuration API OpenRouter
-API_KEY = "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"
+API_KEY = "YOUR-API-KEY"
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 # Fonction de chunking intelligent (conforme au CDC - Section 3.2)
